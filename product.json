@@ -22,7 +22,7 @@
     0.45,
     0
    ],
-   "description": "Yellow arrow along the pipe means open; it turns with the valve so operators can see the position from across the plant.",
+   "description": "Shows the valve position from across the plant: yellow and the arrow along the pipe when open, red when closed. It turns with the valve.",
    "partNo": "BV100-850"
   },
   {
