@@ -23,7 +23,9 @@
     0
    ],
    "description": "Shows the valve position from across the plant: yellow and the arrow along the pipe when open, red when closed. It turns with the valve.",
-   "partNo": "BV100-850"
+   "partNo": "BV100-850",
+   "words": "arrow pointer beacon open closed",
+   "noCut": true
   },
   {
    "node": "Actuator",
@@ -36,7 +38,9 @@
    ],
    "description": "Double-acting pneumatic rack-and-pinion actuator (PA-63). Air on one side opens the valve, air on the other closes it, a quarter turn in about one second.",
    "partNo": "PA63-100",
-   "shell": true
+   "shell": true,
+   "words": "pneumatic operator air drive",
+   "sectionMetal": true
   },
   {
    "node": "Piston_Left",
@@ -48,7 +52,10 @@
     0.2
    ],
    "description": "Aluminium piston with a toothed rack. Air pushes the two pistons apart or together, and the racks turn the pinion.",
-   "partNo": "PA63-210"
+   "partNo": "PA63-210",
+   "words": "rack air cylinder",
+   "listName": "Piston + rack",
+   "noCut": "z"
   },
   {
    "node": "Piston_Right",
@@ -60,7 +67,10 @@
     0.2
    ],
    "description": "The matching piston on the other side. Piston O-rings are in the actuator seal kit.",
-   "partNo": "PA63-210"
+   "partNo": "PA63-210",
+   "words": "rack air cylinder",
+   "listName": "Piston + rack",
+   "noCut": "z"
   },
   {
    "node": "Pinion",
@@ -72,7 +82,9 @@
     -0.17
    ],
    "description": "Gear shaft turned by the racks. It drives the valve stem below and the position indicator on top.",
-   "partNo": "PA63-300"
+   "partNo": "PA63-300",
+   "words": "gear drive shaft",
+   "noCut": true
   },
   {
    "node": "Solenoid_Valve",
@@ -84,7 +96,14 @@
     0.2
    ],
    "description": "NAMUR-mounted 5/2 solenoid valve, bolted straight onto the actuator's air ports. An electric signal switches the air; plant air comes in through the blue push-in fitting and leaves through the two exhaust silencers.",
-   "partNo": "SV-5224"
+   "partNo": "SV-5224",
+   "words": "coil pilot namur electric air",
+   "details": [
+    [
+     "Type",
+     "5/2, NAMUR mount"
+    ]
+   ]
   },
   {
    "node": "Mounting_Bracket",
@@ -97,7 +116,8 @@
    ],
    "description": "ISO 5211 bracket that bolts the actuator to the valve. Open sides let you see and check the stem coupling.",
    "partNo": "BV100-700",
-   "shell": true
+   "shell": true,
+   "words": "yoke support iso 5211"
   },
   {
    "node": "Stem_Coupling",
@@ -109,7 +129,9 @@
     0.17
    ],
    "description": "Square drive adapter that connects the actuator's pinion to the valve stem.",
-   "partNo": "BV100-710"
+   "partNo": "BV100-710",
+   "words": "adapter adaptor connector drive",
+   "noCut": true
   },
   {
    "node": "Gland",
@@ -121,7 +143,8 @@
     0
    ],
    "description": "Gland follower and disc springs that keep a steady load on the packing, so the stem stays sealed as the packing wears in.",
-   "partNo": "BV100-520"
+   "partNo": "BV100-520",
+   "words": "packing nut follower spring washers belleville"
   },
   {
    "node": "Stem_Packing",
@@ -133,7 +156,10 @@
     0.16
    ],
    "description": "PTFE chevron rings, a thrust washer and an O-ring. They stop leaks along the stem. Part of the seat & seal repair kit.",
-   "partNo": "BV100-KIT1"
+   "partNo": "BV100-KIT1",
+   "words": "leak gland rings chevron ptfe o-ring",
+   "kit": true,
+   "listName": "Seat & seal repair kit"
   },
   {
    "node": "Stem",
@@ -145,7 +171,15 @@
     -0.17
    ],
    "description": "Blow-out-proof stainless stem. Its tang sits in the slot on top of the ball and turns it a quarter turn.",
-   "partNo": "BV100-310"
+   "partNo": "BV100-310",
+   "words": "spindle shaft",
+   "noCut": true,
+   "details": [
+    [
+     "Diameter",
+     "33 mm"
+    ]
+   ]
   },
   {
    "node": "End_Cap",
@@ -158,7 +192,8 @@
    ],
    "description": "Bolted end piece with the inlet flange. Taking it off gives full access to the ball and seats for repair.",
    "partNo": "BV100-110",
-   "shell": true
+   "shell": true,
+   "words": "closure flange body half"
   },
   {
    "node": "Body_Bolts",
@@ -171,7 +206,11 @@
    ],
    "description": "8 stainless studs and nuts that clamp the end cap to the body.",
    "partNo": "BV100-910",
-   "qty": 8
+   "qty": 8,
+   "words": "studs nuts screws",
+   "sold": "each",
+   "orderQty": 8,
+   "hideSize": true
   },
   {
    "node": "Body_Seal",
@@ -183,7 +222,10 @@
     0.16
    ],
    "description": "Spiral-wound graphite gasket between body and end cap. Replace it every time the valve is opened. In the repair kit.",
-   "partNo": "BV100-KIT1"
+   "partNo": "BV100-KIT1",
+   "words": "gasket joint leak",
+   "kit": true,
+   "listName": "Seat & seal repair kit"
   },
   {
    "node": "Seat_Inlet",
@@ -195,7 +237,10 @@
     -0.18
    ],
    "description": "Reinforced PTFE seat ring that the ball presses against for a tight shut-off. Seats are the main wear part. In the repair kit.",
-   "partNo": "BV100-KIT1"
+   "partNo": "BV100-KIT1",
+   "words": "seat ring ptfe leak seal",
+   "kit": true,
+   "listName": "Seat & seal repair kit"
   },
   {
    "node": "Ball",
@@ -207,7 +252,18 @@
     0.24
    ],
    "description": "Full-bore stainless ball, hard-chromed. Open, its hole lines up with the pipe; a quarter turn closes it.",
-   "partNo": "BV100-200"
+   "partNo": "BV100-200",
+   "words": "sphere closure",
+   "details": [
+    [
+     "Diameter",
+     "154 mm"
+    ],
+    [
+     "Bore",
+     "102 mm"
+    ]
+   ]
   },
   {
    "node": "Seat_Outlet",
@@ -219,7 +275,10 @@
     -0.18
    ],
    "description": "The second seat on the outlet side. Always replace seats in pairs.",
-   "partNo": "BV100-KIT1"
+   "partNo": "BV100-KIT1",
+   "words": "seat ring ptfe leak seal",
+   "kit": true,
+   "listName": "Seat & seal repair kit"
   },
   {
    "node": "Body",
@@ -232,7 +291,8 @@
    ],
    "description": "One-piece CF8M stainless casting with the outlet flange and the stem neck.",
    "partNo": "BV100-100",
-   "shell": true
+   "shell": true,
+   "words": "housing casting"
   },
   {
    "node": "Pipe_Inlet",
@@ -243,7 +303,10 @@
     0,
     0
    ],
-   "description": "Not part of the valve: a short piece of 4 in pipe with its flange, gasket and bolts, shown so you can see the water arrive."
+   "description": "Not part of the valve: a short piece of 4 in pipe with its flange, gasket and bolts, shown so you can see the water arrive.",
+   "example": true,
+   "sectionMetal": true,
+   "shell": true
   },
   {
    "node": "Pipe_Outlet",
@@ -254,7 +317,10 @@
     0,
     0
    ],
-   "description": "Not part of the valve: the pipe on the outlet side. When the valve closes, the water here stops."
+   "description": "Not part of the valve: the pipe on the outlet side. When the valve closes, the water here stops.",
+   "example": true,
+   "sectionMetal": true,
+   "shell": true
   }
  ],
  "spin": [
@@ -354,557 +420,10 @@
    "closedText": "Closed: the ball turns 90°, flow stops"
   }
  },
- "flow": {
-  "paths": [
-   [
-    [
-     -0.2935,
-     0.1145,
-     0
-    ],
-    [
-     -0.2,
-     0.1145,
-     0
-    ],
-    [
-     -0.12,
-     0.1145,
-     0
-    ],
-    [
-     -0.09,
-     0.1145,
-     0
-    ],
-    [
-     -0.07,
-     0.1145,
-     0
-    ],
-    [
-     -0.05,
-     0.1145,
-     0
-    ],
-    [
-     -0.025,
-     0.1145,
-     0
-    ],
-    [
-     0,
-     0.1145,
-     0
-    ],
-    [
-     0.025,
-     0.1145,
-     0
-    ],
-    [
-     0.05,
-     0.1145,
-     0
-    ],
-    [
-     0.07,
-     0.1145,
-     0
-    ],
-    [
-     0.09,
-     0.1145,
-     0
-    ],
-    [
-     0.12,
-     0.1145,
-     0
-    ],
-    [
-     0.2,
-     0.1145,
-     0
-    ],
-    [
-     0.2935,
-     0.1145,
-     0
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.2,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.12,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.09,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.07,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.05,
-     0.1345,
-     0.01
-    ],
-    [
-     -0.025,
-     0.1345,
-     0.01
-    ],
-    [
-     0,
-     0.1345,
-     0.01
-    ],
-    [
-     0.025,
-     0.1345,
-     0.01
-    ],
-    [
-     0.05,
-     0.1345,
-     0.01
-    ],
-    [
-     0.07,
-     0.1345,
-     0.01
-    ],
-    [
-     0.09,
-     0.1345,
-     0.01
-    ],
-    [
-     0.12,
-     0.1345,
-     0.01
-    ],
-    [
-     0.2,
-     0.1345,
-     0.01
-    ],
-    [
-     0.2935,
-     0.1345,
-     0.01
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.2,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.12,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.09,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.07,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.05,
-     0.0945,
-     -0.01
-    ],
-    [
-     -0.025,
-     0.0945,
-     -0.01
-    ],
-    [
-     0,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.025,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.05,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.07,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.09,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.12,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.2,
-     0.0945,
-     -0.01
-    ],
-    [
-     0.2935,
-     0.0945,
-     -0.01
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.2,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.12,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.09,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.07,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.05,
-     0.1245,
-     -0.022
-    ],
-    [
-     -0.025,
-     0.1245,
-     -0.022
-    ],
-    [
-     0,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.025,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.05,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.07,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.09,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.12,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.2,
-     0.1245,
-     -0.022
-    ],
-    [
-     0.2935,
-     0.1245,
-     -0.022
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.2,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.12,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.09,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.07,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.05,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     -0.025,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.025,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.05,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.07,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.09,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.12,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.2,
-     0.10250000000000001,
-     0.022
-    ],
-    [
-     0.2935,
-     0.10250000000000001,
-     0.022
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.2,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.12,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.09,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.07,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.05,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     -0.025,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.025,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.05,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.07,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.09,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.12,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.2,
-     0.14450000000000002,
-     -0.006
-    ],
-    [
-     0.2935,
-     0.14450000000000002,
-     -0.006
-    ]
-   ],
-   [
-    [
-     -0.2935,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.2,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.12,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.09,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.07,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.05,
-     0.0845,
-     0.004
-    ],
-    [
-     -0.025,
-     0.0845,
-     0.004
-    ],
-    [
-     0,
-     0.0845,
-     0.004
-    ],
-    [
-     0.025,
-     0.0845,
-     0.004
-    ],
-    [
-     0.05,
-     0.0845,
-     0.004
-    ],
-    [
-     0.07,
-     0.0845,
-     0.004
-    ],
-    [
-     0.09,
-     0.0845,
-     0.004
-    ],
-    [
-     0.12,
-     0.0845,
-     0.004
-    ],
-    [
-     0.2,
-     0.0845,
-     0.004
-    ],
-    [
-     0.2935,
-     0.0845,
-     0.004
-    ]
-   ]
-  ],
-  "color": "#3fb4ff",
-  "size": 0.0045,
-  "speed": 0.16,
-  "count": 22,
-  "gate": 0.369
- },
  "cutaway": {
   "axis": "z",
-  "pos": 0.5
+  "pos": 0.4316,
+  "otherPos": 0.5
  },
  "paint": [
   {
@@ -982,8 +501,9 @@
  },
  "note": "Original concept product made for this demo. ORVIK is not a real brand; specifications are illustrative.",
  "enquiry": {
-  "email": "spares@orvik.example",
-  "subject": "ORVIK BV-100 spare parts"
+  "email": "nadiv@flowstackautomations.com",
+  "subject": "Spare parts enquiry: ORVIK BV-100",
+  "orderRef": "BV-100"
  },
  "features": {
   "scenes": [
@@ -1008,8 +528,7 @@
     "Pinion",
     "Solenoid_Valve"
    ],
-   "focus": "Actuator",
-   "view": "iso"
+   "focus": "Actuator"
   },
   {
    "title": "Remove the bracket and coupling",
@@ -1018,8 +537,7 @@
     "Mounting_Bracket",
     "Stem_Coupling"
    ],
-   "focus": "Mounting_Bracket",
-   "view": "iso"
+   "focus": "Mounting_Bracket"
   },
   {
    "title": "Take the valve out of the line",
@@ -1028,8 +546,7 @@
     "Pipe_Inlet",
     "Pipe_Outlet"
    ],
-   "focus": "Body",
-   "view": "front"
+   "focus": "Body"
   },
   {
    "title": "Open the body",
@@ -1039,8 +556,7 @@
     "End_Cap",
     "Body_Seal"
    ],
-   "focus": "End_Cap",
-   "view": "front"
+   "focus": "End_Cap"
   },
   {
    "title": "Take out the seats and ball",
@@ -1050,8 +566,7 @@
     "Ball",
     "Seat_Outlet"
    ],
-   "focus": "Ball",
-   "view": "iso"
+   "focus": "Ball"
   },
   {
    "title": "Renew the stem packing",
@@ -1061,8 +576,11 @@
     "Stem_Packing",
     "Stem"
    ],
-   "focus": "Stem_Packing",
-   "view": "iso"
+   "focus": "Stem_Packing"
   }
- ]
+ ],
+ "bomMerge": true,
+ "water": {
+  "speed": 170
+ }
 }
